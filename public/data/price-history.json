@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-10T22:17:35.453781+00:00",
+  "lastUpdated": "2026-12-12T05:43:03.650743+00:00",
   "records": [
     {
       "modelId": "c7l",
@@ -418,6 +418,17 @@
       "dealId": "d4536ce1-1450-4913-b779-bbf3c6324de1",
       "publishedAt": "2026-12-07T08:17:46.002Z",
       "collectedAt": "2026-12-10T22:17:35.453781+00:00",
+      "recordType": "snapshot"
+    },
+    {
+      "modelId": "c7l",
+      "title": "Smart TV 65\" TCL 4K UHD SQD-Mini LED 65C7L Google TV 2026",
+      "price": 6849.0,
+      "store": "AliExpress",
+      "url": "https://pechincha.ai/p/d4536ce1-1450-4913-b779-bbf3c6324de1/smart-tv-65-tcl-4k-uhd-sqd-mini-led-65c7l-google-tv-2026",
+      "dealId": "d4536ce1-1450-4913-b779-bbf3c6324de1",
+      "publishedAt": "2026-12-07T08:17:46.002Z",
+      "collectedAt": "2026-12-12T05:43:03.650743+00:00",
       "recordType": "snapshot"
     }
   ]
